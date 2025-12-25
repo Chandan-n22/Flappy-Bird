@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+    user-select: none;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #000;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* GAME */
+#game {
+    width: 360px;
+    height: 600px;
+    background: url("assets/background-day.png") center/cover no-repeat;
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 0 35px rgba(0,255,255,0.4);
+}
+
+#game.night {
+    filter: brightness(0.45);
+}
+
+/* BIRD */
+#bird {
+    width: 26px;
+    height: 26px;
+    background: radial-gradient(circle at 30% 30%, #ffeb3b, #f9a825);
+    border-radius: 50%;
+    position: absolute;
+    left: 80px;
+    top: 260px;
+}
+
+/* PIPES */
+.pipe {
+    position: absolute;
+    width: 60px;
+    background: linear-gradient(#2e7d32, #1b5e20);
+    border-radius: 6px;
+}
+
+/* UI */
+#ready, #gameover {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 160px;
+    height: 60px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#ready {
+    top: 220px;
+    background-image: url("assets/Get-rady.png");
+}
+
+#gameover {
+    top: 220px;
+    background-image: url("assets/game-over.png");
+    display: none;
+}
+
+#score {
+    position: absolute;
+    top: 10px;
+    width: 100%;
+    text-align: center;
+    font-size: 36px;
+    color: #fff;
+}
+
+#highscore {
+    position: absolute;
+    top: 52px;
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    color: #fff;
+    opacity: 0.8;
+}
+
+/* CONTROLS */
+#controls {
+    position: absolute;
+    bottom: 8px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+#controls button {
+    font-size: 12px;
+    padding: 6px 8px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+/* JUMP BUTTON */
+#jumpBtn {
+    margin-top: 14px;
+    width: 220px;
+    height: 54px;
+    font-size: 22px;
+    font-weight: bold;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(#ffeb3b, #f9a825);
+    color: #000;
+    cursor: pointer;
+    box-shadow: 0 6px 0 #c49000;
+}
+
+#jumpBtn:active {
+    transform: translateY(4px);
+    box-shadow: 0 2px 0 #c49000;
+}
+
+/* PARTICLES */
+.particle {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: red;
+    border-radius: 50%;
+    pointer-events: none;
+}

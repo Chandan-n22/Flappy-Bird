@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced Flappy Bird</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#000000">
+</head>
+<body>
+
+<div id="container">
+
+    <div id="game">
+        <div id="bird"></div>
+
+        <div id="ready"></div>
+        <div id="gameover"></div>
+
+        <div id="score">0</div>
+        <div id="highscore">BEST: 0</div>
+
+        <div id="controls">
+            <button id="toggleDay">🌙 Night</button>
+            <button id="toggleParticles">🔥 Particles: ON</button>
+            <button id="toggleDifficulty">⚡ Difficulty: ON</button>
+        </div>
+    </div>
+
+    <button id="jumpBtn">⬆ JUMP</button>
+
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
