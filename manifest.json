@@ -1,0 +1,8 @@
+{
+  "name": "Advanced Flappy Bird",
+  "short_name": "Flappy",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000"
+}
